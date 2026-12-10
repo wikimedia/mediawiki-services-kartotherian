@@ -7,7 +7,7 @@ variants:
   # We use the mapnik base image that already contains
   # a build of Mapnik 4 libs/binaries built from source.
   kartotherian-build-dev:
-    base: docker-registry.wikimedia.org/mapnik:4.0.2-3-20260621
+    base: docker-registry.wikimedia.org/mapnik:4.0.2-3-20261209
     runs:
       environment:
         # mapnik-config lives in /srv/bin
